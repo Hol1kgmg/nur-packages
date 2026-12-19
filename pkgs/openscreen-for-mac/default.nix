@@ -6,7 +6,7 @@
 }:
 
 let
-  version = "2.1.2";
+  version = "2.5.0";
 
   # Upstream ships prebuilt, Developer ID-signed and notarized .dmg images for
   # macOS only; the project's own flake covers Linux. Building from source here
@@ -15,11 +15,11 @@ let
   sources = {
     aarch64-darwin = {
       url = "https://github.com/getopenscreen/openscreen/releases/download/v${version}/Openscreen-macOS-Apple-Silicon-${version}.dmg";
-      hash = "sha256-ExPTN2yiv/Xer/yBFOeGjkVF5blYKHc+MHbVahWnD04=";
+      hash = "sha256-vZa0MK1EBFZtJue8Zq3mz7/5S+T+EbJi5LqfglFkwK0=";
     };
     x86_64-darwin = {
       url = "https://github.com/getopenscreen/openscreen/releases/download/v${version}/Openscreen-macOS-Intel-${version}.dmg";
-      hash = "sha256-pQlPBX+QKEEWwqDi/8dXVrMNSl8bwTKxO8RIuND/wW4=";
+      hash = "sha256-KcGsvrrLcrQPk6xkCyhLB7wy628xJoiVoBUwSc3PxeY=";
     };
   };
 
