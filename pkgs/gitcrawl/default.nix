@@ -8,16 +8,16 @@
 # go.mod が go 1.27 を要求する。nixpkgs の既定 go が追いつくまで固定する
 (buildGoModule.override { go = go_1_27; }) rec {
   pname = "gitcrawl";
-  version = "0.22.0";
+  version = "0.24.2";
 
   src = fetchFromGitHub {
     owner = "openclaw";
     repo = "gitcrawl";
     rev = "v${version}";
-    hash = "sha256-jpPmWRJSjB3Eoo56poXjVlOc7PiJvWsPgYp5Bvv4dK4=";
+    hash = "sha256-iNt5Co8TeIr6sMFUdWwvJZd0TxmCeo/Ev6swfRr7RRw=";
   };
 
-  vendorHash = "sha256-NRPXPPL2kbS6LwRQvVJ7xde+4vZT0aVihM4vwJifQug=";
+  vendorHash = "sha256-Cawqkx+KKODATtIer608buOxOkaxJWSBAl5nPcWxfLs=";
 
   subPackages = [ "cmd/gitcrawl" ];
 
